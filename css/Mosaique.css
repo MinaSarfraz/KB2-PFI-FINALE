@@ -1,0 +1,59 @@
+.imageFrame {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  aspect-ratio: 1/1;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 2px solid rgb(157, 215, 229);
+
+  &:hover {
+    scale: 1.05;
+    transition: var(--trans-speed);
+  }
+
+  transition: var(--trans-speed);
+}
+
+
+.main {
+  display: grid;
+  gap: 15px;
+  padding: 20px;
+}
+
+/* 2 colonnes si < 500px */
+@media (max-width: 499px) {
+  .main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+/* 3 colonnes si < 700px */
+@media (min-width: 500px) and (max-width: 699px) {
+  .main {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* 4 colonnes si < 900px */
+@media (min-width: 700px) and (max-width: 899px) {
+  .main {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* 5 colonnes si < 1100px */
+@media (min-width: 900px) and (max-width: 1099px) {
+  .main {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+/* 6 colonnes si >= 1100px */
+@media (min-width: 1100px) {
+  .main {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}

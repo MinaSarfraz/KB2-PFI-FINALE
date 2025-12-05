@@ -1,0 +1,48 @@
+:root {
+  --duration: 0.75s;
+  --detailsPadding: 25px;
+  interpolate-size: allow-keywords;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+  background-color: rgb(186, 199, 235);
+  border-radius: 20px;
+  padding: 10px;
+  margin-bottom: 5px;
+
+  &::marker {
+    font-size: 1.5em;
+  }
+}
+
+details {
+  div {
+    margin: 5px 0;
+    padding-left: 10px;
+  }
+
+  span {
+    color: rgb(76, 57, 213);
+    font-family: monospace;
+    text-decoration: underline;
+
+  }
+
+  &::details-content {
+    opacity: 0;
+    block-size: 0;
+    overflow-y: clip;
+    transition:
+      /* paramètres de l'animation */
+      content-visibility var(--duration) allow-discrete,
+      opacity var(--duration),
+      block-size var(--duration);
+  }
+
+  &[open]::details-content {
+    opacity: 1;
+    block-size: auto;
+  }
+}

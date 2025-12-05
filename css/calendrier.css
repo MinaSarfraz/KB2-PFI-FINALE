@@ -1,0 +1,55 @@
+.calendar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.month {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  width: 300px;
+  border: 1px solid #031025;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.month-name {
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  font-weight: 50;
+  color: rgb(3, 23, 65);
+  text-align: center;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 3px;
+}
+
+.day {
+  text-align: center;
+  padding: 10px;
+  border-radius: 50px;
+}
+
+.holiday {
+  background-color: rgb(195, 209, 240);
+
+}
+
+.histoire {
+  font-family: 'Lobster', cursive;
+  font-size: 30px;
+  color: #e27db3;
+  text-align: center;
+  margin-bottom: 30px;
+}
